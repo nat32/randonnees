@@ -7,8 +7,6 @@ import java.nio.file.Paths;
 import java.security.Principal;
 import java.util.*;
 
-
-import com.hiking.repository.HikeRepository;
 import org.springframework.validation.FieldError;
 import org.springframework.web.multipart.MultipartFile;
 
@@ -43,9 +41,6 @@ public class HikeController {
 
 	@Autowired
 	private UserService userService;
-
-	@Autowired
-	private HikeRepository hikeRepository;
 
 
 	@RequestMapping(value = "/showHikes/{user_id}", method = RequestMethod.GET)
