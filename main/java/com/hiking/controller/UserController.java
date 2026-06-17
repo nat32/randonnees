@@ -2,10 +2,8 @@ package com.hiking.controller;
 
 import com.hiking.model.Hike;
 import com.hiking.model.User;
-import com.hiking.repository.HikeRepository;
 import com.hiking.service.UserService;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.jdbc.core.simple.SimpleJdbcInsert;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.stereotype.Controller;
@@ -21,12 +19,6 @@ import java.util.*;
 
 @Controller
 public class UserController {
-
-    @Autowired
-    private HikeRepository hikeRepository;
-
-    @Autowired
-    private JdbcTemplate jdbcTemplate;
 
     @Autowired
     private UserService userService;
